@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Assignment 17 - Form Validation</title>
+  <style>
+    .field { margin-bottom: 10px; }
+  </style>
+</head>
+<body>
+  <form action="submit.php" method="post">
+    <div class="field">
+      <label for="fullname" class="visually-hidden">Full name</label>
+      <input id="fullname" name="fullname" type="text" placeholder="Full name" required>
+    </div>
+
+    <div class="field">
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" placeholder="you@college.edu" required>
+    </div>
+
+    <div class="field">
+      <label for="mobile">Mobile</label>
+      <input
+        id="mobile"
+        name="mobile"
+        type="tel"
+        placeholder="10-digit mobile"
+        pattern="[0-9]{10}"
+        title="Enter exactly 10 digits"
+        required>
+    </div>
+
+    <div class="field">
+      <label for="password">Password</label>
+      <input
+        id="password"
+        name="password"
+        type="password"
+        placeholder="Min 6 characters"
+        minlength="6"
+        required>
+    </div>
+
+    <div class="field">
+      <label for="age">Age</label>
+      <input id="age" name="age" type="number" placeholder="Age (17-30)" min="17" max="30" required>
+    </div>
+
+    <button type="submit">Register</button>
+  </form>
+</body>
+</html>
