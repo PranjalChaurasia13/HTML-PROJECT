@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Assignment 15 - Form Inputs</title>
+  <style>
+    .field { margin-bottom: 10px; }
+  </style>
+</head>
+<body>
+  <form>
+    <fieldset>
+      <legend>Personal Details</legend>
+
+      <div class="field">
+        <label for="name">Name:</label>
+        <input id="name" name="name" type="text">
+      </div>
+
+      <div class="field">
+        <label for="email">Email:</label>
+        <input id="email" name="email" type="email">
+      </div>
+
+      <div class="field">
+        <label for="password">Password:</label>
+        <input id="password" name="password" type="password">
+      </div>
+
+      <div class="field">
+        <span>Gender:</span>
+        <input id="gender-m" name="gender" type="radio" value="male">
+        <label for="gender-m">Male</label>
+        <input id="gender-f" name="gender" type="radio" value="female">
+        <label for="gender-f">Female</label>
+      </div>
+
+      <div class="field">
+        <span>Hobbies:</span>
+        <input id="hobby-reading" name="hobbies" type="checkbox" value="reading">
+        <label for="hobby-reading">Reading</label>
+        <input id="hobby-coding" name="hobbies" type="checkbox" value="coding">
+        <label for="hobby-coding">Coding</label>
+      </div>
+
+      <div class="field">
+        <label for="dob">DOB:</label>
+        <input id="dob" name="dob" type="date">
+      </div>
+    </fieldset>
+  </form>
+</body>
+</html>
