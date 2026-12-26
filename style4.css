@@ -1,0 +1,30 @@
+
+{padding :0px;
+    margin:0px;
+    box-sizing:border-box;
+}
+
+
+
+body{
+    background-color:pink;
+    display:flex;
+   justify-content: center;
+   align-items:center;
+}
+h1{
+    text-align :center;
+    background-color:rgb(72, 143, 143); 
+}
+
+
+
+
+
+.box{
+    height: 400px;
+    width: 600px;
+    background-color:white;
+    padding: 60px;
+
+}
